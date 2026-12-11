@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>IntelGram</title>
+<script>
+(function () {
+  var path = location.pathname.replace(/^\/+|\/+$/g, '');
+  var known = { download: 1, tour: 1, compare: 1, profiles: 1, ios: 1, support: 1 };
+  var seg = (path.split('/')[0] || '').toLowerCase();
+  var hash = known[seg] ? seg : '404';
+  location.replace('/#' + hash + location.search);
+})();
+</script>
+</head>
+<body></body>
+</html>
